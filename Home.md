@@ -16,3 +16,10 @@ The cmake.py script imports a config-data file (currently only CSV) and from a b
 * **-c filename.csv** = Import a customer data CSV different to the default. 
 * **-b filename.txt** = Import a base config file different to the default. 
 * **-s siteRef** = Select a single site to process site 1 is the first line of config data below the heading.
+
+### Defaults
+* Customer data filename: **config-data.csv**
+* Base Configuration filename: **base-config.txt**
+* Display generated configuration to the display: **NO**
+* Write generated configuration to the filesystem: **NO**
+* Generated configuration site filenames: **{hostname}.txt**
