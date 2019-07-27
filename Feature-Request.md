@@ -8,7 +8,7 @@ _Chris Davies_
 _Chris Davies_  
 **DONE**
 
-* Profile ability to import excel files. xls or xlsx, need a way of identifying the file-type either using file or magic  
+* Ability to import excel files. xls or xlsx, base-config and template1 files could all be included in workbooks.  
 _Chris Davies_
 
 * Define base-config in the CSV under one of the headings.  
