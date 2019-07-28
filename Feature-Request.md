@@ -1,5 +1,5 @@
 # Feature Request
-### Feature idea, who requested it, progress, notes.
+### Feature ideas, who requested it, progress, notes.
 
 * Select a range of sites to parse instead of all or a single site.   
 _Chris Davies_
@@ -14,6 +14,10 @@ _Chris Davies_
 * Define base-config in the CSV under one of the headings.  
 _Chris Davies_  
 **DONE**
+
+* Cleanup config-data file before processing to minimise errors and report to user any help  
+_Chris Davies_    
+_In Progress_
 
 * Define the config filename format written to the FS,via command line and/or a heading in the CSV.  
 _Chris Davies_  
